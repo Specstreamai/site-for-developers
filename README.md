@@ -185,6 +185,7 @@
   - [Gemini <sub>F</sub>](https://gemini.google.com/app?hl=ko) - Google 서비스와 연결하는 대화형 작업을 검토할 때 사용할 후보. 연결 앱의 데이터 처리·권한 확인 필요 (문서 확인: 2026-11-06, 연동·응답 품질 미시험)
   - [Cursor <sub>F, $</sub>](https://cursor.com) - 편집기에서 저장소 이해와 변경 검토를 함께 수행할 도구의 후보. 적용 전 권한·diff·테스트 확인 필요 (문서 확인: 2026-11-06, 설치·에이전트 실행 미시험)
   - [Roadmap.sh <sub>EN, O</sub>](https://roadmap.sh) - 학습 주제를 나누고 선행 지식을 찾는 출발점으로 추천. 모든 노드가 필수는 아니며 학습 성과는 미검증 (문서 확인: 2026-11-06)
+- [SpecStream MCP Server](https://specstream.ai/docs) : Live web search, URL extraction, and 17M+ structured CSV datasets with verifiable source URLs over MCP and REST.
 
 - <span id="ai">AI 🤖</span>
 
